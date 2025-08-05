@@ -1,0 +1,24 @@
+# Build artifacts
+bin/
+obj/
+.vs/
+
+# Environment variables
+.env
+
+# User-specific files
+*.user
+*.suo
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Executables and libraries
+*.exe
+*.dll
